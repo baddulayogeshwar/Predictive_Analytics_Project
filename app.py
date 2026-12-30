@@ -86,7 +86,6 @@ def main():
         try:
             transformed = scaler.transform(input_frame)
             prediction = int(model.predict(transformed)[0])
-            label = "Yes" if str(prediction) == "1" else str(prediction)
             # The training workflow encodes No=0 and Yes=1.
             is_churn = prediction == 1 or str(prediction).strip().lower() == "yes"
             st.subheader("Prediction result")
