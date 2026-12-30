@@ -99,6 +99,24 @@ streamlit run app.py
 
 Ensure the trained model files are present in the `models/` directory before launching the dashboard.
 
+## Streamlit Dashboard Output
+
+The Streamlit application provides an interactive **Customer Churn Prediction System**. Users can enter a customer's subscription length and monthly spend, then select **Predict Customer Churn** to view the model result.
+
+### Example prediction
+
+| Input / Output | Example value |
+|---|---:|
+| Subscription Length | 12 months |
+| Monthly Spend | ₹100.00 |
+| Prediction | Customer is predicted to churn |
+| Estimated Churn Probability | 50.08% |
+| Model Used | Logistic Regression |
+
+This is an example run captured from the dashboard, not a guarantee of future customer behavior. The probability is produced by the trained model and should be interpreted in the context of the dataset and its limitations.
+
+The dashboard also identifies the four algorithms evaluated in this project: Logistic Regression, Decision Tree, Random Forest, and K-Nearest Neighbors.
+
 ## Notes and Limitations
 
 - `Customer_ID` is an identifier and should not be used as a predictive feature.
