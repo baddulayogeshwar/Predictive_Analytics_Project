@@ -2,7 +2,7 @@
 
 An end-to-end **classification and predictive analytics project** that explores customer churn, compares machine-learning models, and provides an interactive Streamlit application for individual predictions.
 
-> **Project scope:** This is an educational demonstration built with a dataset of 1,000 records and two predictive features. The model output is not a guarantee of customer behaviour and is not validated for production decisions.
+> **Project scope:** This educational demonstration uses a dataset of 1,000 records and two predictive features. Model output is not a guarantee of customer behaviour and is not validated for production decisions.
 
 ## Quick links
 
@@ -11,6 +11,7 @@ An end-to-end **classification and predictive analytics project** that explores 
 - [Trained model artifacts](models/)
 - [Exploratory analysis charts](images/)
 - [Dashboard output PDF](streamlitoutput.pdf)
+- [Automated quality checks](.github/workflows/ci.yml)
 
 ## Project at a glance
 
@@ -27,7 +28,7 @@ An end-to-end **classification and predictive analytics project** that explores 
 
 ## Dashboard
 
-Run the application locally using the steps below. The dashboard includes dataset summary metrics, a churn prediction form, probability output when supported by the model, dataset charts, and sample records.
+The Streamlit application provides dataset summary metrics, a churn prediction form, probability output when supported by the model, dataset charts, and sample records.
 
 A captured dashboard output is available as [streamlitoutput.pdf](streamlitoutput.pdf).
 
@@ -50,12 +51,7 @@ A captured dashboard output is available as [streamlitoutput.pdf](streamlitoutpu
 
 ## Model comparison
 
-The project evaluates four classification algorithms:
-
-1. Logistic Regression
-2. Decision Tree
-3. Random Forest
-4. K-Nearest Neighbors (KNN)
+The project evaluates Logistic Regression, Decision Tree, Random Forest, and K-Nearest Neighbors (KNN).
 
 The workflow includes a stratified train/test split, feature scaling for algorithms that require it, model comparison, and hyperparameter tuning. Review the saved charts for the recorded comparisons:
 
@@ -63,7 +59,7 @@ The workflow includes a stratified train/test split, feature scaling for algorit
 
 ![Tuned model comparison](images/tuned_model_comparison.png)
 
-Evaluation should consider **precision, recall, F1-score, and the confusion matrix**, not accuracy alone. Scores are intentionally not stated in this overview; use the executed notebook/results as the source of truth rather than assuming a metric.
+Evaluation should consider **precision, recall, F1-score, and the confusion matrix**, not accuracy alone. No performance score is claimed here; use the actual executed evaluation results as the source of truth.
 
 ## Machine-learning workflow
 
@@ -113,7 +109,6 @@ Predictive_Analytics_Project/
 │       └── ci.yml
 ├── app.py
 ├── requirements.txt
-├── predictive_analytics.ipynb
 ├── streamlitoutput.pdf
 └── README.md
 ```
@@ -161,6 +156,10 @@ Open the local URL printed in the terminal (usually http://localhost:8501). If t
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## Automated quality checks
+
+GitHub Actions runs dependency installation, Python compilation, and dataset validation tests on pushes and pull requests to `main`. Check the [Actions tab](https://github.com/baddulayogeshwar/Predictive_Analytics_Project/actions) for the latest run result.
 
 ## Limitations and responsible use
 
