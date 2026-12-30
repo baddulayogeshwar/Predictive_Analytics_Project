@@ -1,9 +1,21 @@
-@"
-.venv/
-venv/
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Secrets and local configuration
 .env
+.env.*
+
+# OS and editor files
 .DS_Store
-"@ | Set-Content .gitignore
+Thumbs.db
+.vscode/
